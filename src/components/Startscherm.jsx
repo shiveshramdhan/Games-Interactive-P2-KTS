@@ -4,9 +4,9 @@ const StartScherm = () => {
   return (
     <main className="start-screen">
       <h1 className="title">Duelora</h1>
-      <button className="button-start" type="button">
-        <Link to="/lobby">Start Game</Link>
-      </button>
+      <Link className="button-start" to="/lobby">
+        Start Game
+      </Link>
     </main>
   );
 };
