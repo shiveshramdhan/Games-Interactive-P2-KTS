@@ -3,6 +3,9 @@ import Home from "./pages/HomePage";
 import "./App.css";
 import Lobby from "./pages/Lobby";
 import NoPage from "./pages/NoPage";
+import Kaartenoverzicht from "./pages/Kaartenoverzicht";
+import GamePage from "./pages/GamePage";
+import Speluitleg from "./pages/Speluitleg";
 
 function App() {
   return (
@@ -10,7 +13,10 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route index element={<Home />} />
+          <Route path="/game" element={<GamePage />} />
           <Route path="/lobby" element={<Lobby />} />
+          <Route path="/cards" element={<Kaartenoverzicht />} />
+          <Route path="/uitleg" element={<Speluitleg />} />
           <Route path="*" element={<NoPage />} />
         </Routes>
       </BrowserRouter>
