@@ -92,3 +92,282 @@ body {
     font-size: clamp(2.5rem, 8vw, 5rem);
     text-shadow: 0 0 24px rgba(129, 140, 248, 0.45);
 }
+
+.battle-page {
+    width: min(100% - 2rem, 960px);
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 2rem 0 3rem;
+}
+
+.battle-header,
+.hand-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.battle-header {
+    margin-bottom: 1.5rem;
+}
+
+.eyebrow {
+    margin: 0 0 0.35rem;
+    color: #a5b4fc;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+}
+
+.battle-header h1,
+.hand-heading h2 {
+    margin: 0;
+    color: #f8fafc;
+}
+
+.battle-header h1 {
+    font-size: clamp(1.7rem, 5vw, 2.25rem);
+}
+
+.turn-badge,
+.card-count {
+    padding: 0.55rem 0.85rem;
+    border: 1px solid rgba(165, 180, 252, 0.25);
+    border-radius: 999px;
+    background: rgba(30, 41, 59, 0.75);
+    color: #e0e7ff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.arena {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 3.5rem minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem;
+    border: 1px solid rgba(165, 180, 252, 0.16);
+    border-radius: 1.25rem;
+    background: rgba(30, 41, 59, 0.85);
+}
+
+.fighter-panel {
+    min-width: 0;
+    padding: 1.25rem;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 0.75rem;
+    background: rgba(15, 23, 42, 0.5);
+}
+
+.player-panel {
+    border-top: 3px solid #818cf8;
+}
+
+.enemy-panel {
+    border-top: 3px solid #fb7185;
+}
+
+.fighter-side {
+    margin: 0;
+    color: #a5b4fc;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.enemy-panel .fighter-side {
+    color: #fda4af;
+}
+
+.fighter-panel h2 {
+    margin: 0.3rem 0 1rem;
+    color: #f8fafc;
+    font-size: 1.25rem;
+    text-align: center;
+}
+
+.health {
+    margin-bottom: 1rem;
+}
+
+.health-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.45rem;
+    color: #cbd5e1;
+    font-size: 0.8rem;
+}
+
+.health-label strong {
+    color: #f8fafc;
+    white-space: nowrap;
+}
+
+.health-track {
+    height: 0.65rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #334155;
+}
+
+.health-fill {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+}
+
+.player-health {
+    background: linear-gradient(90deg, #6366f1, #a5b4fc);
+}
+
+.enemy-health {
+    background: linear-gradient(90deg, #e11d48, #fb7185);
+}
+
+.player-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.65rem;
+    border-radius: 0.5rem;
+    background: rgba(51, 65, 85, 0.45);
+    color: #cbd5e1;
+    font-size: 0.8rem;
+}
+
+.stat strong {
+    color: #fff;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.arena-divider {
+    display: grid;
+    place-items: center;
+}
+
+.arena-divider span {
+    color: #cbd5e1;
+    font-size: 0.85rem;
+    font-weight: 800;
+}
+
+.enemy-intent {
+    margin: 0;
+    padding: 0.65rem;
+    border-radius: 0.5rem;
+    background: rgba(127, 29, 29, 0.22);
+    color: #fecdd3;
+    font-size: 0.78rem;
+    text-align: center;
+}
+
+.hand-section {
+    margin-top: 1.5rem;
+    padding: 1.25rem;
+    border: 1px solid rgba(165, 180, 252, 0.16);
+    border-radius: 0.75rem;
+    background: rgba(30, 41, 59, 0.65);
+}
+
+.hand-heading {
+    margin-bottom: 1rem;
+}
+
+.hand-heading h2 {
+    font-size: 1.3rem;
+}
+
+.card-hand {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.85rem;
+}
+
+.game-card {
+    min-height: 8rem;
+    padding: 0.9rem;
+    border: 1px solid rgba(165, 180, 252, 0.2);
+    border-radius: 0.65rem;
+    background: rgba(15, 23, 42, 0.65);
+}
+
+.card-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    color: #c7d2fe;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.card-topline strong {
+    padding: 0.25rem 0.45rem;
+    border-radius: 999px;
+    background: rgba(99, 102, 241, 0.32);
+    color: #fff;
+    white-space: nowrap;
+}
+
+.game-card h3 {
+    margin: 1rem 0 0.4rem;
+    color: #f8fafc;
+    font-size: 0.95rem;
+}
+
+.game-card p {
+    margin: 0;
+    color: #cbd5e1;
+    font-size: 0.8rem;
+    line-height: 1.45;
+}
+
+@media (max-width: 620px) {
+    .battle-page {
+        width: min(100% - 1rem, 480px);
+        padding-top: 1rem;
+    }
+
+    .arena {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.75rem;
+        padding: 0.75rem;
+    }
+
+    .fighter-panel {
+        padding: 1rem;
+    }
+
+    .arena-divider {
+        margin: 0;
+    }
+
+    .hand-section {
+        padding: 1rem;
+    }
+
+    .card-hand {
+        grid-template-columns: 1fr;
+    }
+
+    .game-card {
+        min-height: auto;
+    }
+
+    .game-card h3 {
+        margin-top: 0.7rem;
+    }
+}
